@@ -24,9 +24,9 @@ namespace Simli
 
         /// <summary>
         /// Version of the Simli model used for the face<br/>
-        /// Example: 1
+        /// Example: 3
         /// </summary>
-        /// <example>1</example>
+        /// <example>3</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("simli_version")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required int SimliVersion { get; set; }
@@ -58,7 +58,7 @@ namespace Simli
         /// <param name="name"></param>
         /// <param name="simliVersion">
         /// Version of the Simli model used for the face<br/>
-        /// Example: 1
+        /// Example: 3
         /// </param>
         /// <param name="isPublic">
         /// Whether the face is public: usable by any account that has its face ID, though not listed or discoverable
