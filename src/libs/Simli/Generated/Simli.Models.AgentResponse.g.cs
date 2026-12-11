@@ -122,9 +122,9 @@ namespace Simli
 
         /// <summary>
         /// Version of the Simli model used for the face<br/>
-        /// Example: 1
+        /// Example: 3
         /// </summary>
-        /// <example>1</example>
+        /// <example>3</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("simli_version")]
         public int? SimliVersion { get; set; }
 
@@ -193,7 +193,7 @@ namespace Simli
         /// </param>
         /// <param name="simliVersion">
         /// Version of the Simli model used for the face<br/>
-        /// Example: 1
+        /// Example: 3
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
