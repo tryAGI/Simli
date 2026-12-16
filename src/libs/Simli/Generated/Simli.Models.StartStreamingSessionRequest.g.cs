@@ -104,6 +104,12 @@ namespace Simli
         public global::System.Guid? ForegroundId { get; set; }
 
         /// <summary>
+        /// Optional Trinity-2 animation model checkpoint ("default", "latest", or a date in YYYY-MM-DD, YYYYMMDD, YYYY-MM-DD.N, or ISO-8601 format). Omit, pass null, "", or "default" to use the avatar's creation-date default.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("animation_model_checkpoint")]
+        public string? AnimationModelCheckpoint { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -157,6 +163,9 @@ namespace Simli
         /// <param name="foregroundId">
         /// One of your uploaded foregrounds, by the id POST /assets/foregrounds returned, laid over the avatar through its transparency and cropped to fill the canvas. Trinity-2 only; otherwise as background_id. A streaming session can change it afterwards with FG_ messages.
         /// </param>
+        /// <param name="animationModelCheckpoint">
+        /// Optional Trinity-2 animation model checkpoint ("default", "latest", or a date in YYYY-MM-DD, YYYYMMDD, YYYY-MM-DD.N, or ISO-8601 format). Omit, pass null, "", or "default" to use the avatar's creation-date default.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -175,7 +184,8 @@ namespace Simli
             double? avatarPositionY,
             global::Simli.CameraSetting? camera,
             global::System.Guid? backgroundId,
-            global::System.Guid? foregroundId)
+            global::System.Guid? foregroundId,
+            string? animationModelCheckpoint)
         {
             this.FaceId = faceId ?? throw new global::System.ArgumentNullException(nameof(faceId));
             this.ApiVersion = apiVersion;
@@ -192,6 +202,7 @@ namespace Simli
             this.Camera = camera;
             this.BackgroundId = backgroundId;
             this.ForegroundId = foregroundId;
+            this.AnimationModelCheckpoint = animationModelCheckpoint;
         }
 
         /// <summary>
