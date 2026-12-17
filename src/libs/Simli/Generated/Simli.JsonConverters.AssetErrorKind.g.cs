@@ -1,0 +1,53 @@
+#nullable enable
+
+namespace Simli.JsonConverters
+{
+    /// <inheritdoc />
+    public sealed class AssetErrorKindJsonConverter : global::System.Text.Json.Serialization.JsonConverter<global::Simli.AssetErrorKind>
+    {
+        /// <inheritdoc />
+        public override global::Simli.AssetErrorKind Read(
+            ref global::System.Text.Json.Utf8JsonReader reader,
+            global::System.Type typeToConvert,
+            global::System.Text.Json.JsonSerializerOptions options)
+        {
+            switch (reader.TokenType)
+            {
+                case global::System.Text.Json.JsonTokenType.String:
+                {
+                    var stringValue = reader.GetString();
+                    if (stringValue != null)
+                    {
+                        return global::Simli.AssetErrorKindExtensions.ToEnum(stringValue) ?? default;
+                    }
+
+                    break;
+                }
+                case global::System.Text.Json.JsonTokenType.Number:
+                {
+                    var numValue = reader.GetInt32();
+                    return (global::Simli.AssetErrorKind)numValue;
+                }
+                case global::System.Text.Json.JsonTokenType.Null:
+                {
+                    return default(global::Simli.AssetErrorKind);
+                }
+                default:
+                    throw new global::System.ArgumentOutOfRangeException(nameof(reader));
+            }
+
+            return default;
+        }
+
+        /// <inheritdoc />
+        public override void Write(
+            global::System.Text.Json.Utf8JsonWriter writer,
+            global::Simli.AssetErrorKind value,
+            global::System.Text.Json.JsonSerializerOptions options)
+        {
+            writer = writer ?? throw new global::System.ArgumentNullException(nameof(writer));
+
+            writer.WriteStringValue(global::Simli.AssetErrorKindExtensions.ToValueString(value));
+        }
+    }
+}

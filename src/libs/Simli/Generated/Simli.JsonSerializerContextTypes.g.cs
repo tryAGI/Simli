@@ -194,243 +194,319 @@ namespace Simli
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.TokenRequest? Type39 { get; set; }
+        public global::Simli.StartAnimateSessionRequest? Type39 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Simli.AnyOf<string, int?>>? Type40 { get; set; }
+        public global::Simli.StartAnimateSessionRequestInputMode? Type40 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.AnyOf<string, int?>? Type41 { get; set; }
+        public global::Simli.AnimateTokenResponse? Type41 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.HistoryRecord? Type42 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, string>? Type42 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.HistoryRecordSimliModel? Type43 { get; set; }
+        public global::System.DateTimeOffset? Type43 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.DateTimeOffset? Type44 { get; set; }
+        public global::Simli.TokenRequest? Type44 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Simli.ModelUse>? Type45 { get; set; }
+        public global::System.Collections.Generic.IList<global::Simli.AnyOf<string, int?>>? Type45 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.ModelUse? Type46 { get; set; }
+        public global::Simli.AnyOf<string, int?>? Type46 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.SessionMetrics? Type47 { get; set; }
+        public global::Simli.HistoryRecord? Type47 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.HistoryRecordMeteredUsage? Type48 { get; set; }
+        public global::Simli.HistoryRecordSimliModel? Type48 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.MeterUsage? Type49 { get; set; }
+        public global::System.Collections.Generic.IList<global::Simli.ModelUse>? Type49 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.EstimatedCost? Type50 { get; set; }
+        public global::Simli.ModelUse? Type50 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.ModelUseRole? Type51 { get; set; }
+        public global::Simli.SessionMetrics? Type51 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.EstimatedCostByServiceUSD? Type52 { get; set; }
+        public global::Simli.HistoryRecordMeteredUsage? Type52 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.MeterUsageListPricesPerMillion? Type53 { get; set; }
+        public global::Simli.MeterUsage? Type53 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.SessionMetricsStartup? Type54 { get; set; }
+        public global::Simli.EstimatedCost? Type54 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.SessionMetricsSpeech? Type55 { get; set; }
+        public global::Simli.ModelUseRole? Type55 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.SessionMetricsTurns? Type56 { get; set; }
+        public global::Simli.EstimatedCostByServiceUSD? Type56 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.SessionMetricsReplies? Type57 { get; set; }
+        public global::Simli.MeterUsageListPricesPerMillion? Type57 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, long>? Type58 { get; set; }
+        public global::Simli.SessionMetricsStartup? Type58 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public long? Type59 { get; set; }
+        public global::Simli.SessionMetricsSpeech? Type59 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.SessionMetricsUsage? Type60 { get; set; }
+        public global::Simli.SessionMetricsTurns? Type60 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.SessionMetricsUsageLlm? Type61 { get; set; }
+        public global::Simli.SessionMetricsReplies? Type61 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.SessionMetricsUsageTts? Type62 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, long>? Type62 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.SessionMetricsUsageStt? Type63 { get; set; }
+        public long? Type63 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.Error? Type64 { get; set; }
+        public global::Simli.SessionMetricsUsage? Type64 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.BodyEnqueueGSAGenerationFacesGsCreatePost? Type65 { get; set; }
+        public global::Simli.SessionMetricsUsageLlm? Type65 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public byte[]? Type66 { get; set; }
+        public global::Simli.SessionMetricsUsageTts? Type66 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.BodyPreprocessImageFacesTrinityPreprocessPost? Type67 { get; set; }
+        public global::Simli.SessionMetricsUsageStt? Type67 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.AssetKind? Type68 { get; set; }
+        public global::Simli.Error? Type68 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.Asset? Type69 { get; set; }
+        public global::Simli.BodyEnqueueGSAGenerationFacesGsCreatePost? Type69 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.ListedAsset? Type70 { get; set; }
+        public byte[]? Type70 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.ListedAssetVariant2? Type71 { get; set; }
+        public global::Simli.BodyPreprocessImageFacesTrinityPreprocessPost? Type71 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.BodyUploadAssetAssetsKindPost? Type72 { get; set; }
+        public global::Simli.AssetError? Type72 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.TrinityGenerationState? Type73 { get; set; }
+        public global::Simli.AssetErrorKind? Type73 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.TrinityGeneration? Type74 { get; set; }
+        public global::Simli.AssetErrorResponse? Type74 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.TrinityGenerationStatus? Type75 { get; set; }
+        public global::System.Collections.Generic.IList<global::Simli.AssetError>? Type75 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Simli.TrinityGeneration>? Type76 { get; set; }
+        public global::Simli.RetrieveAssetsRequest? Type76 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.TrinityVersion? Type77 { get; set; }
+        public global::System.Collections.Generic.IList<global::System.Guid>? Type77 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.SignStaticUrlStaticAudioSignPostRequest? Type78 { get; set; }
+        public global::Simli.SignedFaceAssets? Type78 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public float? Type79 { get; set; }
+        public global::Simli.SignedImageAsset? Type79 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, string>? Type80 { get; set; }
+        public global::Simli.SignedImageAssetKind? Type80 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Simli.GetIceServersComposeIceGetResponseItem>? Type81 { get; set; }
+        public global::Simli.RendererAsset? Type81 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.GetIceServersComposeIceGetResponseItem? Type82 { get; set; }
+        public global::Simli.RetrieveAssetsResponse? Type82 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.StartAudioToVideoSessionComposeTokenPostResponse? Type83 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::Simli.SignedFaceAssets>? Type83 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.StartAudioToVideoSessionComposeTokenPostResponse2? Type84 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::Simli.SignedImageAsset>? Type84 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.StartAudioToVideoSessionComposeTokenPostResponse3? Type85 { get; set; }
+        public global::Simli.AssetKind? Type85 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.SignStaticUrlStaticAudioSignPostResponse? Type86 { get; set; }
+        public global::Simli.Asset? Type86 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.AudioToVideoInterfaceStaticAudioPostResponse? Type87 { get; set; }
+        public global::Simli.ListedAsset? Type87 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.EnqueueGSAGenerationFacesGsCreatePostResponse? Type88 { get; set; }
+        public global::Simli.ListedAssetVariant2? Type88 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Simli.FacesResponse>? Type89 { get; set; }
+        public global::Simli.BodyUploadAssetAssetsKindPost? Type89 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Simli.ListedAsset>? Type90 { get; set; }
+        public global::Simli.TrinityGenerationState? Type90 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.InitIntegrationsLivekitAgentsPostResponse? Type91 { get; set; }
+        public global::Simli.TrinityGeneration? Type91 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.GetHistorySessionsResponse? Type92 { get; set; }
+        public global::Simli.TrinityGenerationStatus? Type92 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Simli.HistoryRecord>? Type93 { get; set; }
+        public global::System.Collections.Generic.IList<global::Simli.TrinityGeneration>? Type93 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.GetRatelimiterSessionsResponse? Type94 { get; set; }
+        public global::Simli.TrinityVersion? Type94 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Simli.AgentResponse>? Type95 { get; set; }
+        public global::Simli.SignStaticUrlStaticAudioSignPostRequest? Type95 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.CreatePipecatSessionTokenAutoTokenPostResponse? Type96 { get; set; }
+        public float? Type96 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.CreatePipecatSessionTokenAutoTokenPostResponseModel? Type97 { get; set; }
+        public global::System.Collections.Generic.IList<global::Simli.GetIceServersComposeIceGetResponseItem>? Type97 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Simli.CreatePipecatSessionTokenAutoTokenPostResponse2? Type98 { get; set; }
+        public global::Simli.GetIceServersComposeIceGetResponseItem? Type98 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Simli.StartAudioToVideoSessionComposeTokenPostResponse? Type99 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Simli.StartAudioToVideoSessionComposeTokenPostResponse2? Type100 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Simli.StartAudioToVideoSessionComposeTokenPostResponse3? Type101 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Simli.StartAnimateSessionComposeAnimateTokenPostResponse? Type102 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Simli.StartAnimateSessionComposeAnimateTokenPostResponse2? Type103 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Simli.StartAnimateSessionComposeAnimateTokenPostResponse3? Type104 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Simli.SignStaticUrlStaticAudioSignPostResponse? Type105 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Simli.AudioToVideoInterfaceStaticAudioPostResponse? Type106 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Simli.EnqueueGSAGenerationFacesGsCreatePostResponse? Type107 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Simli.FacesResponse>? Type108 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Simli.ListedAsset>? Type109 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Simli.InitIntegrationsLivekitAgentsPostResponse? Type110 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Simli.GetHistorySessionsResponse? Type111 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Simli.HistoryRecord>? Type112 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Simli.GetRatelimiterSessionsResponse? Type113 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Simli.AgentResponse>? Type114 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Simli.CreatePipecatSessionTokenAutoTokenPostResponse? Type115 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Simli.CreatePipecatSessionTokenAutoTokenPostResponseModel? Type116 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Simli.CreatePipecatSessionTokenAutoTokenPostResponse2? Type117 { get; set; }
 
         /// <summary>
         ///
@@ -451,26 +527,34 @@ namespace Simli
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Simli.TrinityGeneration>? ListType4 { get; set; }
+        public global::System.Collections.Generic.List<global::Simli.AssetError>? ListType4 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Simli.GetIceServersComposeIceGetResponseItem>? ListType5 { get; set; }
+        public global::System.Collections.Generic.List<global::System.Guid>? ListType5 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Simli.FacesResponse>? ListType6 { get; set; }
+        public global::System.Collections.Generic.List<global::Simli.TrinityGeneration>? ListType6 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Simli.ListedAsset>? ListType7 { get; set; }
+        public global::System.Collections.Generic.List<global::Simli.GetIceServersComposeIceGetResponseItem>? ListType7 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Simli.HistoryRecord>? ListType8 { get; set; }
+        public global::System.Collections.Generic.List<global::Simli.FacesResponse>? ListType8 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Simli.AgentResponse>? ListType9 { get; set; }
+        public global::System.Collections.Generic.List<global::Simli.ListedAsset>? ListType9 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.List<global::Simli.HistoryRecord>? ListType10 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.List<global::Simli.AgentResponse>? ListType11 { get; set; }
     }
 }
