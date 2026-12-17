@@ -110,6 +110,20 @@ namespace Simli
         public string? AnimationModelCheckpoint { get; set; }
 
         /// <summary>
+        /// How long the minted session_token stays valid to start a session, in seconds (60 to 86400; default 300).<br/>
+        /// Default Value: 300
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("token_expiry_seconds")]
+        public int? TokenExpirySeconds { get; set; }
+
+        /// <summary>
+        /// Minimum lifetime in seconds for signed avatar package_urls and background_url returned with the token (60 to 86400; default 300).<br/>
+        /// Default Value: 300
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("asset_expiry_seconds")]
+        public int? AssetExpirySeconds { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -166,6 +180,14 @@ namespace Simli
         /// <param name="animationModelCheckpoint">
         /// Optional Trinity-2 animation model checkpoint ("default", "latest", or a date in YYYY-MM-DD, YYYYMMDD, YYYY-MM-DD.N, or ISO-8601 format). Omit, pass null, "", or "default" to use the avatar's creation-date default.
         /// </param>
+        /// <param name="tokenExpirySeconds">
+        /// How long the minted session_token stays valid to start a session, in seconds (60 to 86400; default 300).<br/>
+        /// Default Value: 300
+        /// </param>
+        /// <param name="assetExpirySeconds">
+        /// Minimum lifetime in seconds for signed avatar package_urls and background_url returned with the token (60 to 86400; default 300).<br/>
+        /// Default Value: 300
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -185,7 +207,9 @@ namespace Simli
             global::Simli.CameraSetting? camera,
             global::System.Guid? backgroundId,
             global::System.Guid? foregroundId,
-            string? animationModelCheckpoint)
+            string? animationModelCheckpoint,
+            int? tokenExpirySeconds,
+            int? assetExpirySeconds)
         {
             this.FaceId = faceId ?? throw new global::System.ArgumentNullException(nameof(faceId));
             this.ApiVersion = apiVersion;
@@ -203,6 +227,8 @@ namespace Simli
             this.BackgroundId = backgroundId;
             this.ForegroundId = foregroundId;
             this.AnimationModelCheckpoint = animationModelCheckpoint;
+            this.TokenExpirySeconds = tokenExpirySeconds;
+            this.AssetExpirySeconds = assetExpirySeconds;
         }
 
         /// <summary>

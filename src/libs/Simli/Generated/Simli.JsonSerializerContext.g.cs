@@ -59,6 +59,10 @@ namespace Simli
 
             typeof(global::Simli.JsonConverters.SimliModelsNullableJsonConverter),
 
+            typeof(global::Simli.JsonConverters.StartAnimateSessionRequestInputModeJsonConverter),
+
+            typeof(global::Simli.JsonConverters.StartAnimateSessionRequestInputModeNullableJsonConverter),
+
             typeof(global::Simli.JsonConverters.TtsProviderJsonConverter),
 
             typeof(global::Simli.JsonConverters.TtsProviderNullableJsonConverter),
@@ -70,6 +74,14 @@ namespace Simli
             typeof(global::Simli.JsonConverters.ModelUseRoleJsonConverter),
 
             typeof(global::Simli.JsonConverters.ModelUseRoleNullableJsonConverter),
+
+            typeof(global::Simli.JsonConverters.AssetErrorKindJsonConverter),
+
+            typeof(global::Simli.JsonConverters.AssetErrorKindNullableJsonConverter),
+
+            typeof(global::Simli.JsonConverters.SignedImageAssetKindJsonConverter),
+
+            typeof(global::Simli.JsonConverters.SignedImageAssetKindNullableJsonConverter),
 
             typeof(global::Simli.JsonConverters.AssetKindJsonConverter),
 
@@ -138,12 +150,16 @@ namespace Simli
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.SessionDetails))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<string>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.StartStreamingSessionRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.StartAnimateSessionRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.StartAnimateSessionRequestInputMode), TypeInfoPropertyName = "StartAnimateSessionRequestInputMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.AnimateTokenResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, string>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTimeOffset))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.TokenRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Simli.AnyOf<string, int?>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.AnyOf<string, int?>), TypeInfoPropertyName = "AnyOfStringInt322")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.HistoryRecord))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.HistoryRecordSimliModel), TypeInfoPropertyName = "HistoryRecordSimliModel2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTimeOffset))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Simli.ModelUse>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.ModelUse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.SessionMetrics))]
@@ -167,6 +183,19 @@ namespace Simli
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.BodyEnqueueGSAGenerationFacesGsCreatePost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(byte[]))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.BodyPreprocessImageFacesTrinityPreprocessPost))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.AssetError))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.AssetErrorKind), TypeInfoPropertyName = "AssetErrorKind2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.AssetErrorResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Simli.AssetError>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.RetrieveAssetsRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::System.Guid>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.SignedFaceAssets))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.SignedImageAsset))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.SignedImageAssetKind), TypeInfoPropertyName = "SignedImageAssetKind2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.RendererAsset))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.RetrieveAssetsResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, global::Simli.SignedFaceAssets>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, global::Simli.SignedImageAsset>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.AssetKind), TypeInfoPropertyName = "AssetKind2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.Asset))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.ListedAsset), TypeInfoPropertyName = "ListedAsset2")]
@@ -179,12 +208,14 @@ namespace Simli
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.TrinityVersion), TypeInfoPropertyName = "TrinityVersion2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.SignStaticUrlStaticAudioSignPostRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(float))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, string>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Simli.GetIceServersComposeIceGetResponseItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.GetIceServersComposeIceGetResponseItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.StartAudioToVideoSessionComposeTokenPostResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.StartAudioToVideoSessionComposeTokenPostResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.StartAudioToVideoSessionComposeTokenPostResponse3))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.StartAnimateSessionComposeAnimateTokenPostResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.StartAnimateSessionComposeAnimateTokenPostResponse2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.StartAnimateSessionComposeAnimateTokenPostResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.SignStaticUrlStaticAudioSignPostResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.AudioToVideoInterfaceStaticAudioPostResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Simli.EnqueueGSAGenerationFacesGsCreatePostResponse))]
@@ -202,6 +233,8 @@ namespace Simli
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Simli.AnyOf<string, int?>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Simli.ModelUse>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Simli.AssetError>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::System.Guid>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Simli.TrinityGeneration>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Simli.GetIceServersComposeIceGetResponseItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Simli.FacesResponse>))]
